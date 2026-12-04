@@ -17,6 +17,7 @@ book:
       chapters:
         - 01_overview/01_introduction.qmd
         - 01_overview/02_clinical_research_data_standards.qmd
+        - 01_overview/03_biomedical_ontologies.qmd       
 
       
 

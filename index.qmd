@@ -2,7 +2,7 @@
 
 ## Description
 
-This website provides an overview of healthcare data standards, including common data elements, health care terminologies, and biomedical ontologies, with specific applications to clinical research.
+This website gives an overview of healthcare data standards, including common data elements, health care terminologies, and biomedical ontologies, with specific applications to clinical research.
 
 ## License
 
