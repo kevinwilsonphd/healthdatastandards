@@ -1,9 +1,9 @@
-# Applied Regression Analysis
+# Health Care Data Standards
 
 ## Description
 
 This is the repo for the website
-[Applied Regression Analysis](https://jonno312.github.io/applied_regression_analysis/).
+[Health Care Data Standards](https://kevinwilsonphd.github.io/healthdatastandards/).
 
 ## License
 
