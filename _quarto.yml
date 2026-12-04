@@ -1,0 +1,31 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Health Care Data Standards"
+  author: "Kevin Wilson"
+  date: last-modified
+  reader-mode: true
+  sidebar:
+    collapse-level: 1
+  repo-url: https://github.com/kevinwilsonphd/healthcaredatastandards
+  chapters:
+    - index.qmd
+    - part: "Overview"
+      chapters:
+        - 01_overview/01_introduction.qmd
+        - 01_overview/02_clinical_research_data_standards.qmd
+
+      
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    link-external-newwindow: true
+
+
+
+
