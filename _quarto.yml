@@ -20,7 +20,6 @@ book:
         - 01_overview/03_biomedical_ontologies.qmd       
         - 01_overview/04_semantic_web_standards.qmd
         - 01_overview/05_discussion_and_conclusion.qmd
-      
 
 format:
   html:
