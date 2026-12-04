@@ -1,6 +1,6 @@
 ---
 title: "Discussion and Conclusion"
-format: "html"
+format: html
 ---
 
 ## Discussion
