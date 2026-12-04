@@ -8,7 +8,7 @@ book:
   date: last-modified
   reader-mode: true
   sidebar:
-    collapse-level: 1
+    collapse-level: 2
   repo-url: https://github.com/kevinwilsonphd/healthcaredatastandards
   chapters:
     - index.qmd
