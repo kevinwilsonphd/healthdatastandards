@@ -2,11 +2,7 @@
 
 ## Description
 
-Description.
-
-Example:
-
-> Example
+This website provides an overview of healthcare data standards, including common data elements, health care terminologies, and biomedical ontologies, with specific applications to clinical research.
 
 ## License
 
