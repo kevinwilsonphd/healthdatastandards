@@ -1,5 +1,5 @@
 ---
-title: "Clinical Research Data Standards"
+title: "Data Standards"
 format: html
 ---
 
