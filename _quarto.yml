@@ -10,7 +10,7 @@ book:
   sidebar:
     collapse-level: 1
     toc-expand: true
-  repo-url: https://github.com/kevinwilsonphd/healthcaredatastandards
+  repo-url: https://github.com/kevinwilsonphd/healthdatastandards
   chapters:
     - index.qmd
     - part: "Overview"
@@ -19,6 +19,7 @@ book:
         - 01_overview/02_clinical_research_data_standards.qmd
         - 01_overview/03_biomedical_ontologies.qmd       
         - 01_overview/04_semantic_web_standards.qmd
+        - 01_overview/05_discussion_and_conclusion.qmd
       
 
 format:
